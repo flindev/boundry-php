@@ -28,7 +28,7 @@
         "psr-4": {"Boundry\\Test\\": "test/"}
     },
     "support": {
-        "issues": "https://github.com/flindev/boundry-api/issues",
-        "source": "https://github.com/flindev/boundry-api/tree/main/packages/php"
+        "issues": "https://github.com/flindev/boundry-php/issues",
+        "source": "https://github.com/flindev/boundry-php"
     }
 }
