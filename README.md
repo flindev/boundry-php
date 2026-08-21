@@ -1,3 +1,5 @@
+![Boundry PHP SDK — regional email infrastructure for Laravel](https://raw.githubusercontent.com/flindev/boundry-php/main/assets/boundry-sdk-banner.png)
+
 # Boundry PHP SDK
 
 Send transactional email through the Boundry regional API from PHP and Laravel.
