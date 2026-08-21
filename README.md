@@ -9,9 +9,13 @@ you create a project, verify a sending domain there, and use that project's API
 key from your server. Email sends, delivery activity, receiving, domains, and
 webhooks are handled by the regional API for that project.
 
-- [Boundry](https://boundry.dev)
+## Documentation
+
+- [Boundry](https://boundry.dev) — regional transactional email for developers
 - [PHP quickstart](https://boundry.dev/docs/sdks/php)
-- [API reference](https://boundry.dev/docs/api-reference)
+- [Laravel guide](https://boundry.dev/docs/frameworks/laravel)
+- [API reference](https://boundry.dev/docs/api-reference) and [OpenAPI document](https://boundry.dev/openapi.json)
+- [AI-readable documentation](https://boundry.dev/llms.txt)
 - [Create a project and API key](https://boundry.dev/dashboard)
 
 ## Requirements

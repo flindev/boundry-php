@@ -1,7 +1,7 @@
 {
     "name": "boundry/sdk",
-    "description": "The official Boundry SDK for PHP",
-    "keywords": ["boundry", "email", "regional", "sdk"],
+    "description": "Official PHP and Laravel SDK for Boundry regional transactional email",
+    "keywords": ["boundry", "email", "transactional-email", "regional", "data-residency", "laravel", "php", "sdk"],
     "homepage": "https://boundry.dev",
     "license": "MIT",
     "authors": [
@@ -28,6 +28,7 @@
         "psr-4": {"Boundry\\Test\\": "test/"}
     },
     "support": {
+        "docs": "https://boundry.dev/docs/sdks/php",
         "issues": "https://github.com/flindev/boundry-php/issues",
         "source": "https://github.com/flindev/boundry-php"
     }
