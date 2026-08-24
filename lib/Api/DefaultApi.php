@@ -15286,9 +15286,11 @@ class DefaultApi
     /**
      * Operation listEmails
      *
-     * @param  int|null $limit limit (optional, default to 20)
-     * @param  string|null $after after (optional)
-     * @param  string|null $before before (optional)
+     * List emails
+     *
+     * @param  int|null $limit The maximum number of emails to return. You can request between 1 and 100 emails. (optional, default to 20)
+     * @param  string|null $after Return emails after this email ID. Use the first ID from the current page to move toward newer results. (optional)
+     * @param  string|null $before Return emails before this email ID. Use the last ID from the current page to move toward older results. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listEmails'] to see the possible values for this operation
      *
      * @throws \Boundry\ApiException on non-2xx response or if the response body is not in the expected format
@@ -15304,9 +15306,11 @@ class DefaultApi
     /**
      * Operation listEmailsWithHttpInfo
      *
-     * @param  int|null $limit (optional, default to 20)
-     * @param  string|null $after (optional)
-     * @param  string|null $before (optional)
+     * List emails
+     *
+     * @param  int|null $limit The maximum number of emails to return. You can request between 1 and 100 emails. (optional, default to 20)
+     * @param  string|null $after Return emails after this email ID. Use the first ID from the current page to move toward newer results. (optional)
+     * @param  string|null $before Return emails before this email ID. Use the last ID from the current page to move toward older results. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listEmails'] to see the possible values for this operation
      *
      * @throws \Boundry\ApiException on non-2xx response or if the response body is not in the expected format
@@ -15389,9 +15393,11 @@ class DefaultApi
     /**
      * Operation listEmailsAsync
      *
-     * @param  int|null $limit (optional, default to 20)
-     * @param  string|null $after (optional)
-     * @param  string|null $before (optional)
+     * List emails
+     *
+     * @param  int|null $limit The maximum number of emails to return. You can request between 1 and 100 emails. (optional, default to 20)
+     * @param  string|null $after Return emails after this email ID. Use the first ID from the current page to move toward newer results. (optional)
+     * @param  string|null $before Return emails before this email ID. Use the last ID from the current page to move toward older results. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listEmails'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -15410,9 +15416,11 @@ class DefaultApi
     /**
      * Operation listEmailsAsyncWithHttpInfo
      *
-     * @param  int|null $limit (optional, default to 20)
-     * @param  string|null $after (optional)
-     * @param  string|null $before (optional)
+     * List emails
+     *
+     * @param  int|null $limit The maximum number of emails to return. You can request between 1 and 100 emails. (optional, default to 20)
+     * @param  string|null $after Return emails after this email ID. Use the first ID from the current page to move toward newer results. (optional)
+     * @param  string|null $before Return emails before this email ID. Use the last ID from the current page to move toward older results. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listEmails'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -15462,9 +15470,9 @@ class DefaultApi
     /**
      * Create request for operation 'listEmails'
      *
-     * @param  int|null $limit (optional, default to 20)
-     * @param  string|null $after (optional)
-     * @param  string|null $before (optional)
+     * @param  int|null $limit The maximum number of emails to return. You can request between 1 and 100 emails. (optional, default to 20)
+     * @param  string|null $after Return emails after this email ID. Use the first ID from the current page to move toward newer results. (optional)
+     * @param  string|null $before Return emails before this email ID. Use the last ID from the current page to move toward older results. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['listEmails'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException

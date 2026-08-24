@@ -462,7 +462,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets id
      *
-     * @param string $id id
+     * @param string $id The unique email ID.
      *
      * @return self
      */
@@ -489,7 +489,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets message_id
      *
-     * @param string|null $message_id message_id
+     * @param string|null $message_id The RFC 5322 Message-ID assigned to the email, when available.
      *
      * @return self
      */
@@ -516,7 +516,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets from
      *
-     * @param string $from from
+     * @param string $from The sender address, with an optional display name.
      *
      * @return self
      */
@@ -543,7 +543,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets to
      *
-     * @param string[] $to to
+     * @param string[] $to The primary recipient addresses.
      *
      * @return self
      */
@@ -570,7 +570,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets cc
      *
-     * @param string[]|null $cc cc
+     * @param string[]|null $cc The carbon-copy recipient addresses.
      *
      * @return self
      */
@@ -597,7 +597,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets bcc
      *
-     * @param string[]|null $bcc bcc
+     * @param string[]|null $bcc The blind-carbon-copy recipient addresses.
      *
      * @return self
      */
@@ -624,7 +624,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets reply_to
      *
-     * @param string[]|null $reply_to reply_to
+     * @param string[]|null $reply_to The addresses that receive replies to the email.
      *
      * @return self
      */
@@ -651,7 +651,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets subject
      *
-     * @param string $subject subject
+     * @param string $subject The email subject line.
      *
      * @return self
      */
@@ -678,7 +678,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets html
      *
-     * @param string|null $html html
+     * @param string|null $html The HTML body, or `null` when one was not supplied.
      *
      * @return self
      */
@@ -705,7 +705,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets text
      *
-     * @param string|null $text text
+     * @param string|null $text The plain-text body, or `null` when one was not supplied.
      *
      * @return self
      */
@@ -732,7 +732,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets headers
      *
-     * @param object|null $headers headers
+     * @param object|null $headers Custom headers supplied with the email.
      *
      * @return self
      */
@@ -759,7 +759,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets tags
      *
-     * @param mixed[]|null $tags tags
+     * @param mixed[]|null $tags Metadata tags attached to the email.
      *
      * @return self
      */
@@ -786,7 +786,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets last_event
      *
-     * @param string $last_event last_event
+     * @param string $last_event The most recent delivery event recorded for the email.
      *
      * @return self
      */
@@ -813,7 +813,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets scheduled_at
      *
-     * @param \DateTime|null $scheduled_at scheduled_at
+     * @param \DateTime|null $scheduled_at When the email is scheduled to send, or `null` for an immediate send.
      *
      * @return self
      */
@@ -840,7 +840,7 @@ class ReceivedEmail implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets created_at
      *
-     * @param \DateTime $created_at created_at
+     * @param \DateTime $created_at When Boundry accepted the email.
      *
      * @return self
      */

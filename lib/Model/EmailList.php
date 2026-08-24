@@ -35,6 +35,7 @@ use \Boundry\ObjectSerializer;
  * EmailList Class Doc Comment
  *
  * @category Class
+ * @description A cursor-paginated list of outbound emails.
  * @package  Boundry
  * @author   OpenAPI Generator team
  * @link     https://openapi-generator.tech
@@ -359,7 +360,7 @@ class EmailList implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets data
      *
-     * @param \Boundry\Model\Email[] $data data
+     * @param \Boundry\Model\Email[] $data The emails in this page.
      *
      * @return self
      */
@@ -386,7 +387,7 @@ class EmailList implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets has_more
      *
-     * @param bool $has_more has_more
+     * @param bool $has_more Whether more emails are available after this page.
      *
      * @return self
      */
